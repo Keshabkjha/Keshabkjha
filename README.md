@@ -33,6 +33,8 @@
 
 ## 🏆 View my verified badges
 <!--START_SECTION:badges-->
+[![Claude Certified Architect - Professional](https://images.credly.com/size/80x80/images/7583afbc-4aab-4c7d-8af4-d9af72786ab3/blob)](https://www.credly.com/badges/33df206d-286f-496d-8a9d-b738211f5f82)
+[![Claude Certified Developer - Professional](https://images.credly.com/size/80x80/images/85a28eb6-654c-4b2a-8940-e4b2ce807ff8/blob)](https://www.credly.com/badges/f776251f-02cd-458a-9108-c44c69004751)
 [![CCNA: Enterprise Networking, Security, and Automation](https://images.credly.com/size/80x80/images/0a6d331e-8abf-4272-a949-33f754569a76/CCNAENSA__1_.png)](https://www.credly.com/badges/264f7775-1903-458a-a4b0-3eecc1e2ee16)
 [![CCNA: Introduction to Networks](https://images.credly.com/size/80x80/images/70d71df5-f3dc-4380-9b9d-f22513a70417/CCNAITN__1_.png)](https://www.credly.com/badges/4a606839-56e2-41fc-9469-d277c8f1155c)
 [![CCNA: Switching, Routing, and Wireless Essentials](https://images.credly.com/size/80x80/images/f4ccdba9-dd65-4349-baad-8f05df116443/CCNASRWE__1_.png)](https://www.credly.com/badges/311fc957-b1ef-4679-9291-2c115c26e661)
@@ -56,6 +58,8 @@
 [![Celonis Foundations](https://images.credly.com/size/80x80/images/4ff66a5e-7ca4-4018-a50a-621d1075c1bc/Foundations-Learning-Foundational.png)](https://www.credly.com/badges/71aad051-4a23-4382-b945-899c0a6496e6)
 [![Process Intelligence Fundamentals](https://images.credly.com/size/80x80/images/1a6653f1-2f63-4ff9-b6de-75c5904d8e2f/blob)](https://www.credly.com/badges/29f9587e-5c27-4932-95a5-9e358dcdef1f)
 [![Web Development Fundamentals](https://images.credly.com/size/80x80/images/0c1c6eed-818c-4f78-bfaa-7ea8704c863a/image.png)](https://www.credly.com/badges/99475d7b-5a77-48ce-b8ec-49425adc755c)
+[![Develop GenAI Apps with Gemini and Streamlit Skill Badge](https://images.credly.com/size/80x80/images/1dbef1bd-cdb0-40e1-bff4-8200448c3161/blob)](https://www.credly.com/badges/28f0144d-1f38-4670-8fff-7e57c68dae0d)
+[![Prompt Design in Vertex AI Skill Badge](https://images.credly.com/size/80x80/images/cef82b2e-970a-4318-8e59-c3e26b7f5c19/image.png)](https://www.credly.com/badges/028f629d-e725-4c14-a925-d8bfecb47a7f)
 [![Fortinet FortiGate 7.4 Operator](https://images.credly.com/size/80x80/images/4b6db74c-f2da-4958-ad21-27288f2dd7f3/image.png)](https://www.credly.com/badges/bbf53dd2-7b14-4aef-aab5-7570eb297b5a)
 [![Getting Started in Cybersecurity 2.0](https://images.credly.com/size/80x80/images/39641a02-c97f-40d0-8773-d3a475954e9e/image.png)](https://www.credly.com/badges/86b6c467-a75c-47c0-bde5-38a458e01478)
 [![Introduction to the Threat Landscape 2.0](https://images.credly.com/size/80x80/images/083854d8-3a8f-465c-b414-19507f9703d9/image.png)](https://www.credly.com/badges/36e12e60-3528-4797-9673-39417f6500b1)
