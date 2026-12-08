@@ -34,7 +34,7 @@
 ## 🏆 View my verified badges
 <!--START_SECTION:badges-->
 [![Claude Certified Architect - Professional](https://images.credly.com/size/80x80/images/7583afbc-4aab-4c7d-8af4-d9af72786ab3/blob)](https://www.credly.com/badges/33df206d-286f-496d-8a9d-b738211f5f82)
-[![Claude Certified Developer - Professional](https://images.credly.com/size/80x80/images/85a28eb6-654c-4b2a-8940-e4b2ce807ff8/blob)](https://www.credly.com/badges/f776251f-02cd-458a-9108-c44c69004751)
+[![Claude Certified Developer - Professional](https://images.credly.com/size/80x80/images/85a28eb6-654c-4b2a-8940-e4b2ce807ff8/blob)](https://www.credly.com/badges/46fc129f-3e24-4be3-91e8-e5071f08e410)
 [![CCNA: Enterprise Networking, Security, and Automation](https://images.credly.com/size/80x80/images/0a6d331e-8abf-4272-a949-33f754569a76/CCNAENSA__1_.png)](https://www.credly.com/badges/264f7775-1903-458a-a4b0-3eecc1e2ee16)
 [![CCNA: Introduction to Networks](https://images.credly.com/size/80x80/images/70d71df5-f3dc-4380-9b9d-f22513a70417/CCNAITN__1_.png)](https://www.credly.com/badges/4a606839-56e2-41fc-9469-d277c8f1155c)
 [![CCNA: Switching, Routing, and Wireless Essentials](https://images.credly.com/size/80x80/images/f4ccdba9-dd65-4349-baad-8f05df116443/CCNASRWE__1_.png)](https://www.credly.com/badges/311fc957-b1ef-4679-9291-2c115c26e661)
